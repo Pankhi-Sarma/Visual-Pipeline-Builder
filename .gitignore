@@ -1,0 +1,27 @@
+# Node
+node_modules/
+dist/
+build/
+.env
+.npm
+.eslintcache
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+environ/
+venv/
+.venv/
+env/
+
+# System
+.DS_Store
+DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
